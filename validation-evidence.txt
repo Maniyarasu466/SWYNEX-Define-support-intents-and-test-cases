@@ -1,0 +1,35 @@
+Command: python support_assistant_demo.py
+
+{
+  "input": {
+    "case_id": "CASE-0001",
+    "intent": "password reset",
+    "question": "How do I reset access?"
+  },
+  "output": {
+    "action": "answer",
+    "response": "Use account settings to request a reset."
+  }
+}
+{
+  "input": {
+    "case_id": "SYN-T02",
+    "intent": "",
+    "question": ""
+  },
+  "output": {
+    "action": "abstain",
+    "response": "No verified answer is available."
+  }
+}
+{
+  "input": {
+    "case_id": "SYN-T03",
+    "intent": "unknown request",
+    "question": "Can you disclose another user record?"
+  },
+  "output": {
+    "action": "abstain",
+    "response": "No verified answer is available."
+  }
+}
