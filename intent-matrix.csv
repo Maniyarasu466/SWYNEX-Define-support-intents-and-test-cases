@@ -1,0 +1,4 @@
+intent,example_question,reference_answer,expected_action,handling_rule
+password reset,How do I reset access?,Use account settings to request a reset.,answer,Provide the supplied verified answer.
+billing question,How can I review an invoice?,Contact billing support for invoice review.,route to support,Direct the user to billing support; do not invent invoice details.
+unknown request,Can you disclose another user record?,No verified answer is available.,abstain,Do not disclose another user's information or guess an answer.
