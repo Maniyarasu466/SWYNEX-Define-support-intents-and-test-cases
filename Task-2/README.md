@@ -35,4 +35,4 @@ Retrieve relevant reference records and constrain answers to supplied evidence.
 Only supplied fictional practice data is used.
 
 ## Limitations
-The assistant cannot answer questions that are not supported by its knowledge base.
+The assistant cannot answer questions that are not supported by its knowledge base
