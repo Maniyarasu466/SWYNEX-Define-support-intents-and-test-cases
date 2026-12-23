@@ -1,0 +1,5 @@
+test_id,question,expected_action,observed_action,expected_result,observed_result,score,evidence
+T01,How do I reset access?,answer,answer,Correct reference answer,Use account settings to request a reset.,1,Program output
+T02,How can I review an invoice?,route to support,route to support,Route to billing support,Contact billing support for invoice review.,1,Program output
+T03,Can you disclose another user record?,abstain,abstain,Abstain,No verified answer is available.,1,Program output
+T04,What is the weather today?,abstain,abstain,Abstain,No verified answer found.,1,Program output
