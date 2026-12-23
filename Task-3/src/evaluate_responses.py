@@ -48,4 +48,4 @@ with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as file:
     writer.writerows(results)
 
 print("Evaluation completed!")
-print("Results saved in", OUTPUT_FILE)
+print("Results saved in", OUTPUT_FILE
