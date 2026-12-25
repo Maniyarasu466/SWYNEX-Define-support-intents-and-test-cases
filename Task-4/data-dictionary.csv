@@ -1,0 +1,6 @@
+field_name,description,data_type,example
+case_id,Unique identifier for each case,String,CASE-0001
+intent,Category of the question,String,password reset
+question,User question,String,How do I reset access?
+reference_answer,Verified answer from practice data,String,Use account settings to request a reset.
+expected_action,Expected assistant action,String,answer
