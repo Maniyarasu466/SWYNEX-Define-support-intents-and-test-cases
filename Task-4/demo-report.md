@@ -40,4 +40,4 @@ Four validation cases are planned:
 - Does not connect to real accounts.
 
 ## 8. Conclusion
-The project demonstrates a basic support assistant with source citations, fallback responses and validation testing.
+The project demonstrates a basic support assistant with source citations, fallback responses and validation testing
