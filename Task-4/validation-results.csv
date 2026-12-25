@@ -1,5 +1,5 @@
 test_id,test_case,expected,observed,evidence
-T01,Normal password reset question,answer,Pending,To be tested in Google Colab
-T02,Empty input,abstain,Pending,To be tested in Google Colab
-T03,Unknown question,abstain,Pending,To be tested in Google Colab
-T04,Billing question,route to support,Pending,To be tested in Google Colab
+T01,Normal password reset question,answer,answer,Google Colab output
+T02,Empty input,abstain,abstain,Google Colab output
+T03,Unknown question,abstain,abstain,Google Colab output
+T04,Billing question,route to support,route to support,Google Colab output
